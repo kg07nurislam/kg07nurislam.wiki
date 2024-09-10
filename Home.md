@@ -1,1 +1,1 @@
-Welcome to the kg07nurislam wiki!
+# Welcome to the kg07nurislam wiki!
